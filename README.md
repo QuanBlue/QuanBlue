@@ -82,6 +82,22 @@
       </tr>
     </thead>
     <tbody>
+	  <tr>
+	      <td><a href="https://github.com/QuanBlue/k9w"><b>K9w</b></a></td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/QuanBlue/k9w?&labelColor=343b41"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/QuanBlue/k9w?&labelColor=343b41"/></td>
+        <td><img alt="Issues" src="https://img.shields.io/github/issues/QuanBlue/k9w?"/></td>
+        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/k9w?"/></td>
+        <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/k9w?"/></td>
+      </tr>
+	  <tr>
+	    <td><a href="https://github.com/QuanBlue/wiki-hub"><b>WikiHub</b></a></td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/QuanBlue/wiki-hub?&labelColor=343b41"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/QuanBlue/wiki-hub?&labelColor=343b41"/></td>
+        <td><img alt="Issues" src="https://img.shields.io/github/issues/QuanBlue/wiki-hub?"/></td>
+        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/wiki-hub?"/></td>
+        <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/wiki-hub?"/></td>
+      </tr>
       <tr>
 	      <td><a href="https://github.com/QuanBlue/Portfolio"><b>Portfolio website</b></a></td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/QuanBlue/Portfolio?&labelColor=343b41"/></td>
@@ -89,6 +105,14 @@
         <td><img alt="Issues" src="https://img.shields.io/github/issues/QuanBlue/Portfolio?"/></td>
         <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/Portfolio?"/></td>
         <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/Portfolio?"/></td>
+      </tr>
+	  <tr>
+	      <td><a href="https://github.com/HCMUS-Project/Jurassic-Adventure-game"><b>Jurassic Adventure game</b></a></td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/HCMUS-Project/Jurassic-Adventure-game?&labelColor=343b41"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/HCMUS-Project/Jurassic-Adventure-game?&labelColor=343b41"/></td>
+        <td><img alt="Issues" src="https://img.shields.io/github/issues/HCMUS-Project/Jurassic-Adventure-game?"/></td>
+        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/HCMUS-Project/Jurassic-Adventure-game?"/></td>
+        <td><img alt="Language" src="https://img.shields.io/github/languages/top/HCMUS-Project/Jurassic-Adventure-game?"/></td>
       </tr>
       <tr>
 	      <td><a href="https://github.com/QuanBlue/chat-grpc"><b>Chat gRPC application</b></a></td>
@@ -98,13 +122,13 @@
         <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/chat-grpc?"/></td>
         <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/chat-grpc?"/></td>
       </tr>
-      <tr>
-	      <td><a href="https://github.com/QuanBlue/tech-automator"><b>Technology automator</b></a></td>
-        <td><img alt="Stars" src="https://img.shields.io/github/stars/QuanBlue/tech-automator?&labelColor=343b41"/></td>
-        <td><img alt="Forks" src="https://img.shields.io/github/forks/QuanBlue/tech-automator?&labelColor=343b41"/></td>
-        <td><img alt="Issues" src="https://img.shields.io/github/issues/QuanBlue/tech-automator?"/></td>
-        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/tech-automator?"/></td>
-        <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/tech-automator?"/></td>
+	  <tr>
+	    <td><a href="https://github.com/QuanBlue/linux-auto-setup"><b>Linux auto setup</b></a></td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/QuanBlue/linux-auto-setup?&labelColor=343b41"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/QuanBlue/linux-auto-setup?&labelColor=343b41"/></td>
+        <td><img alt="Issues" src="https://img.shields.io/github/issues/QuanBlue/linux-auto-setup?"/></td>
+        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/linux-auto-setup?"/></td>
+        <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/linux-auto-setup?"/></td>
       </tr>
       <tr>
 	    <td><a href="https://github.com/QuanBlue/tech-cheatsheets"><b>Technology cheat sheets</b></a></td>
@@ -115,52 +139,12 @@
         <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/tech-cheatsheets?"/></td>
       </tr>
       <tr>
-	    <td><a href="https://github.com/QuanBlue/ansible-web-app-deployment"><b>Ansible auto deploy Web application</b></a></td>
-        <td><img alt="Stars" src="https://img.shields.io/github/stars/QuanBlue/ansible-web-app-deployment?&labelColor=343b41"/></td>
-        <td><img alt="Forks" src="https://img.shields.io/github/forks/QuanBlue/ansible-web-app-deployment?&labelColor=343b41"/></td>
-        <td><img alt="Issues" src="https://img.shields.io/github/issues/QuanBlue/ansible-web-app-deployment?"/></td>
-        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/ansible-web-app-deployment?"/></td>
-        <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/ansible-web-app-deployment?"/></td>
-      </tr>
-      <tr>
-	    <td><a href="https://github.com/QuanBlue/linux-auto-setup"><b>Linux auto setup</b></a></td>
-        <td><img alt="Stars" src="https://img.shields.io/github/stars/QuanBlue/linux-auto-setup?&labelColor=343b41"/></td>
-        <td><img alt="Forks" src="https://img.shields.io/github/forks/QuanBlue/linux-auto-setup?&labelColor=343b41"/></td>
-        <td><img alt="Issues" src="https://img.shields.io/github/issues/QuanBlue/linux-auto-setup?"/></td>
-        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/QuanBlue/linux-auto-setup?"/></td>
-        <td><img alt="Language" src="https://img.shields.io/github/languages/top/QuanBlue/linux-auto-setup?"/></td>
-      </tr>
-       <tr>
-	      <td><a href="https://github.com/HCMUS-Project/Gmail Remote Control"><b>Gmail remote control application</b></a></td>
-        <td><img alt="Stars" src="https://img.shields.io/github/stars/HCMUS-Project/Gmail-Remote-Control?&labelColor=343b41"/></td>
-        <td><img alt="Forks" src="https://img.shields.io/github/forks/HCMUS-Project/Gmail-Remote-Control?&labelColor=343b41"/></td>
-        <td><img alt="Issues" src="https://img.shields.io/github/issues/HCMUS-Project/Gmail-Remote-Control?"/></td>
-        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/HCMUS-Project/Gmail-Remote-Control?"/></td>
-        <td><img alt="Language" src="https://img.shields.io/github/languages/top/HCMUS-Project/Gmail-Remote-Control?"/></td>
-      </tr>
-      <tr>
-	      <td><a href="https://github.com/HCMUS-Project/Jurassic-Adventure-game"><b>Jurassic Adventure game</b></a></td>
-        <td><img alt="Stars" src="https://img.shields.io/github/stars/HCMUS-Project/Jurassic-Adventure-game?&labelColor=343b41"/></td>
-        <td><img alt="Forks" src="https://img.shields.io/github/forks/HCMUS-Project/Jurassic-Adventure-game?&labelColor=343b41"/></td>
-        <td><img alt="Issues" src="https://img.shields.io/github/issues/HCMUS-Project/Jurassic-Adventure-game?"/></td>
-        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/HCMUS-Project/Jurassic-Adventure-game?"/></td>
-        <td><img alt="Language" src="https://img.shields.io/github/languages/top/HCMUS-Project/Jurassic-Adventure-game?"/></td>
-      </tr>
-      <tr>
 	      <td><a href="https://github.com/HCMUS-Project/Safety-application"><b>Safety application</b></a></td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/HCMUS-Project/Safety-application?&labelColor=343b41"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/HCMUS-Project/Safety-application?&labelColor=343b41"/></td>
         <td><img alt="Issues" src="https://img.shields.io/github/issues/HCMUS-Project/Safety-application?"/></td>
         <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/HCMUS-Project/Safety-application?"/></td>
         <td><img alt="Language" src="https://img.shields.io/github/languages/top/HCMUS-Project/Safety-application?"/></td>
-      </tr>
-      <tr>
-	      <td><a href="https://github.com/HCMUS-Project/Storage-File-System.git"><b>Storage File System application</b></a></td>
-        <td><img alt="Stars" src="https://img.shields.io/github/stars/HCMUS-Project/Storage-File-System?&labelColor=343b41"/></td>
-        <td><img alt="Forks" src="https://img.shields.io/github/forks/HCMUS-Project/Storage-File-System?&labelColor=343b41"/></td>
-        <td><img alt="Issues" src="https://img.shields.io/github/issues/HCMUS-Project/Storage-File-System?"/></td>
-        <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/HCMUS-Project/Storage-File-System?"/></td>
-        <td><img alt="Language" src="https://img.shields.io/github/languages/top/HCMUS-Project/Storage-File-System?"/></td>
       </tr>
     </tbody>
   </table>
