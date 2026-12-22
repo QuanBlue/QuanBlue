@@ -12,40 +12,11 @@
   <a href="mailto:quannguyenthanh558@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-43505B?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-Hi, I'm **Quân** (Quan Blue), a DevOps Engineer at **Viettel Solutions Corporation** in Ho Chi Minh City. I run high-availability Kubernetes platforms, the pipelines that ship to them, and the observability stack that watches them.
+Hi, I'm **Quân** (Quan Blue), a **DevOps Engineer** in Ho Chi Minh City. I run high-availability Kubernetes platforms, the pipelines that ship to them, and the observability stack that watches them.
 
 Anything I have to do by hand a second time, I automate or build a tool for. Some of those tools are open source, and you'll find them below.
 
-## Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/QuanBlue/k9w"><img src="https://raw.githubusercontent.com/QuanBlue/k9w/HEAD/assets/social-preview.png" alt="k9w: the k9s workflow, in your browser" width="100%"></a>
-      <h3><a href="https://github.com/QuanBlue/k9w">k9w</a></h3>
-      <p>A self-hosted, keyboard-first Kubernetes web UI. It ships as a single Go + SolidJS binary with multi-cluster RBAC, 2FA and a Helm release manager. Read-only by default, with no database and no telemetry.</p>
-      <p>
-        <img alt="k9w stars" src="https://img.shields.io/github/stars/QuanBlue/k9w?style=flat-square&color=8A6800">
-        <img alt="k9w latest release" src="https://img.shields.io/github/v/release/QuanBlue/k9w?style=flat-square&color=23527C">
-      </p>
-      <p><a href="https://k9w.dev">Website</a> · <a href="https://www.youtube.com/watch?v=oOZ9MWAU1zQ">Video</a> · <a href="https://artifacthub.io/packages/helm/k9w/k9w">Helm chart</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/QuanBlue/wiki-hub"><img src="https://raw.githubusercontent.com/QuanBlue/wiki-hub/HEAD/assets/social-preview.png" alt="WikiHub: the open-source, self-hosted alternative to Confluence and Notion" width="100%"></a>
-      <h3><a href="https://github.com/QuanBlue/wiki-hub">WikiHub</a></h3>
-      <p>A self-hosted alternative to Confluence and Notion, built with FastAPI and Next.js. It has real-time co-editing, Confluence import, team chat, fine-grained permissions and an optional AI assistant.</p>
-      <p>
-        <img alt="WikiHub stars" src="https://img.shields.io/github/stars/QuanBlue/wiki-hub?style=flat-square&color=8A6800">
-        <img alt="WikiHub latest release" src="https://img.shields.io/github/v/release/QuanBlue/wiki-hub?style=flat-square&color=23527C">
-      </p>
-      <p><a href="https://wikihub.thanhquan.dev">Website</a> · <a href="https://github.com/QuanBlue/wiki-hub/tree/HEAD/docs/demo">Screenshots</a> · <a href="https://artifacthub.io/packages/helm/wiki-hub/wiki-hub">Helm chart</a></p>
-    </td>
-  </tr>
-</table>
-
-## What I do at work
-
-**DevOps Engineer, Viettel Solutions Corporation** · January 2024 to present
+## What I do
 
 - **Platform:** multi-zone RKE2 and k3s clusters across primary and disaster-recovery sites, with HAProxy/Keepalived failover, Longhorn replication and Velero recovery
 - **Delivery:** standardized Jenkins, Helm and Kustomize pipelines, with SonarQube quality gates and a Harbor registry
@@ -62,6 +33,33 @@ Anything I have to do by hand a second time, I automate or build a tool for. Som
     </picture>
   </a>
 </p>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QuanBlue/k9w"><img src="https://raw.githubusercontent.com/QuanBlue/k9w/HEAD/assets/social-preview.png" alt="k9w: the k9s workflow, in your browser" width="100%"></a>
+      <h3><a href="https://github.com/QuanBlue/k9w">K9w</a></h3>
+      <p>A keyboard-first Kubernetes web UI in a single binary. Self-hosted, multi-cluster and read-only by default.</p>
+      <p>
+        <img alt="k9w stars" src="https://img.shields.io/github/stars/QuanBlue/k9w?style=flat-square&color=8A6800">
+        <img alt="k9w latest release" src="https://img.shields.io/github/v/release/QuanBlue/k9w?style=flat-square&color=23527C">
+      </p>
+      <p><a href="https://k9w.dev">Website</a> · <a href="https://www.youtube.com/watch?v=oOZ9MWAU1zQ">Video</a> · <a href="https://artifacthub.io/packages/helm/k9w/k9w">Helm chart</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QuanBlue/wiki-hub"><img src="https://raw.githubusercontent.com/QuanBlue/wiki-hub/HEAD/assets/social-preview.png" alt="WikiHub: the open-source, self-hosted alternative to Confluence and Notion" width="100%"></a>
+      <h3><a href="https://github.com/QuanBlue/wiki-hub">WikiHub</a></h3>
+      <p>A self-hosted alternative to Confluence and Notion, with real-time co-editing and team chat.</p>
+      <p>
+        <img alt="WikiHub stars" src="https://img.shields.io/github/stars/QuanBlue/wiki-hub?style=flat-square&color=8A6800">
+        <img alt="WikiHub latest release" src="https://img.shields.io/github/v/release/QuanBlue/wiki-hub?style=flat-square&color=23527C">
+      </p>
+      <p><a href="https://wikihub.thanhquan.dev">Website</a> · <a href="https://github.com/QuanBlue/wiki-hub/tree/HEAD/docs/demo">Screenshots</a> · <a href="https://artifacthub.io/packages/helm/wiki-hub/wiki-hub">Helm chart</a></p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   Want to talk about Kubernetes, or found a bug in one of my tools?<br>
